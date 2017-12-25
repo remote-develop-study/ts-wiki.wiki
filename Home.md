@@ -1,1 +1,1 @@
-Welcome to the General wiki!
+누구나 작성할 수 있는 위키 공간입니다.
