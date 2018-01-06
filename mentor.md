@@ -1,0 +1,33 @@
+# 멘토 안내
+
+> 1번부터 4번은 멘토로 담당받은 `스프린트 시작일전에 모두 완료`하여야 합니다
+
+## 1. 프로젝트 할당한다
+[프로젝트](https://github.com/orgs/typescript-study/projects)의 칸반에 본인의 할 일을 할당한 후 in progress로 옮기고 할 일 완료 후 Done으로 옮긴다
+
+## 2. 1개 이상의 번역을 한다
+Deep-Dive Book 또는 TypeScript HandBook (선택 또는 둘다) 스터디원들을 위해 번역 한다
+모르거나 애매한 부분이 있다면 [번역규칙](https://github.com/typescript-study/docuement-wiki/wiki/translation-rules)을 참고
+
+모르거나 애매한데 정해진 규칙이 없다면 자유롭게 건의 후 좋은 아이디어는 다음 멘토를 위해 규칙에 올려준다.
+
+## 3. 공부자료를 취합한다.
+주제에 따라 도움되는 자료가 다를 수 있습니다.
+
+[공부자료](https://github.com/typescript-study/docuement-wiki/wiki/resources)를 참고하여 공부하고 더 좋은 자료가 있다면 자유롭게 등록한다.
+
+본인의 느낌 어떻게 학습을 했는 지 애로 사항 같은 부분들을 모두 남겨주시면 좋습니다.
+
+마지막으로 docuement-wiki 저장소에 .md 파일을 만들어 푸쉬
+
+## 4. 테스트 케이스를 만든다  
+다음 스프린트를 위한 테스트 케이스 10개 정도를 만들어 `src/스프린트시작일-스프린트주제.spec.ts`에 만들고 `master branch`에 푸쉬  
+(부담갖지 않고 공부한다는 생각으로)
+
+예) `oop` - `01/10` 시작일 스프린트  
+src/01-10-oop/`oop.spec.ts`
+
+## 5. Q&A
+해당 스프린트가 시작되면 멘티들의 다양한 질문들을 받아주고 이슈를 처리하며 도움을 주도록 합니다.
+
+미비된 부분이나 잘못된 부분에 대해서 피드백이 있으면 바로 바로 수정해줍니다.
