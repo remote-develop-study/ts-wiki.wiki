@@ -7,4 +7,4 @@
 
 - [팀 규칙](https://github.com/typescript-study/docuement-wiki/wiki/team-rules)
 - [스터디 규칙](https://github.com/typescript-study/docuement-wiki/wiki/study-rules)
-- [번역가이드 및 규칙](https://github.com/typescript-study/TypeScript-Study/wiki/translation-rules)
+- [번역가이드 및 규칙](https://github.com/typescript-study/docuement-wiki/wiki/translation-rules)
