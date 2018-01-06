@@ -21,6 +21,8 @@ Deep-Dive Book 또는 TypeScript HandBook (선택 또는 둘다) 스터디원들
 마지막으로 docuement-wiki 저장소에 .md 파일을 만들어 푸쉬
 
 ## 4. 테스트 케이스를 만든다  
+[코드 연습 저장소](https://github.com/typescript-study/play-ground)
+
 다음 스프린트를 위한 테스트 케이스 10개 정도를 만들어 `src/스프린트시작일-스프린트주제.spec.ts`에 만들고 `master branch`에 푸쉬  
 (부담갖지 않고 공부한다는 생각으로)
 
