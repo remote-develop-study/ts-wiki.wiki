@@ -5,6 +5,7 @@
 ## 한글
 - [네이버 사내 타입스크립트 스터디](https://github.com/studye/typescript/issues) (문제시 삭제)  
 - [이웅재님의 타입스크립트 동영상 자료](https://www.youtube.com/user/2woongjae/playlists)  
+- [Poiema-TS](http://poiemaweb.com/typescript-introduction)
 
 ---
 
