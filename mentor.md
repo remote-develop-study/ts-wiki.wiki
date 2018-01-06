@@ -7,6 +7,9 @@
 
 ## 2. 1개 이상의 번역을 한다
 Deep-Dive Book 또는 TypeScript HandBook (선택 또는 둘다) 스터디원들을 위해 번역 한다
+
+HandBook 번역이 우선시되지만 분량이 벅찬 경우 Deep-Dive Book으로 대체 가능 또는 둘다 번역하면 더욱 감사..💯 
+
 모르거나 애매한 부분이 있다면 [번역규칙](https://github.com/typescript-study/docuement-wiki/wiki/translation-rules)을 참고
 
 모르거나 애매한데 정해진 규칙이 없다면 자유롭게 건의 후 좋은 아이디어는 다음 멘토를 위해 규칙에 올려준다.
