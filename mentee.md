@@ -7,6 +7,7 @@
 멘토의 자료를 토대로 공부를 하고 의견을 나눕니다.
 
 ## 3. TDD 푸쉬
+[코드 연습 저장소](https://github.com/typescript-study/play-ground)
 멘토가 내준 테스트 케이스 10가지를 모두 풀어 푸쉬합니다.
 
 물론 `ALL PASS`💯 하는 것도 좋지만 그보다 개념 습득을 중점으로 합니다
