@@ -17,7 +17,7 @@
 - 연락처 : 010-8606-6734
 - 지역 : 인천 or 서울 or 성남
 - 하는 일 : UI Develop or front-end Develop
-- 담당 :DevJang 관리
+- 담당 : DevJang 관리
 
 ## 정주영
 - 나이 : 34
