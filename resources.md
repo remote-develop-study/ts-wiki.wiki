@@ -14,3 +14,8 @@
 - [당신이 알지 못하는 TypeScript 기능](https://moin.world/2017/06/18/10-TypeScript-Features-You-Might-Not-Know)
 - [Microsoft의 공식 타입스크립트 wiki](https://github.com/Microsoft/TypeScript/wiki)  
 - [TypeScript Deep Dive Book](https://basarat.gitbooks.io/typescript)  
+
+---
+
+## 기타
+- [Visual Studio Code TIP](https://github.com/Microsoft/vscode-tips-and-tricks)
