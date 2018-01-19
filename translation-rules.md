@@ -41,4 +41,5 @@
 - emit => 생성
 - error => 오류
 - 유형 => 타입
-- Parameter => 매개 변수, 인자
+- Parameter => 매개 변수
+- Arguments => 인수 || 인자
