@@ -6,7 +6,8 @@
 [프로젝트](https://github.com/orgs/typescript-study/projects)의 칸반에 본인의 할 일을 할당한 후 in progress로 옮기고 할 일 완료 후 Done으로 옮긴다
 
 ## 2. 1개 이상의 번역을 한다
-Deep-Dive Book 또는 TypeScript HandBook (최대한 HandBook 권장) 스터디원들을 위해 번역 한다
+TypeScript HandBook (HandBook 우선) 스터디원들을 위해 번역 한다
+(시간 남으면 Deep-Dive Book 추가 번역은 자유)
 
 HandBook 번역이 우선시되지만 분량이 벅찬 경우 Deep-Dive Book으로 대체 가능 또는 둘다 번역하면 더욱 감사..💯 
 
@@ -43,3 +44,8 @@ src/01-10-oop/`oop.spec.ts`
 해당 스프린트가 시작되면 멘티들의 다양한 질문들을 받아주고 이슈를 처리하며 도움을 주도록 합니다.
 
 미비된 부분이나 잘못된 부분에 대해서 피드백이 있으면 바로 바로 수정해줍니다.
+
+## 7. 코드리뷰
+스프린트 완료 후 멘티들의 코드에 대해 **필히** `코드 리뷰`를 합니다.
+
+칭찬, 질문, 의견 등등 다양하게 Comment를 남깁니다
