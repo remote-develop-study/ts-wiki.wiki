@@ -48,4 +48,4 @@
 - Parameter => 매개 변수
 - Arguments => 인수 || 인자
 - Section => 장
-- 
+- return => 반환
