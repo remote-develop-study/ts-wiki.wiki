@@ -6,8 +6,6 @@
 ---
 
 - [스프린트 튜토리얼](https://github.com/typescript-study/docuement-wiki/wiki/study-example)
-- [멘토 튜토리얼](https://github.com/typescript-study/docuement-wiki/wiki/mentor)
-- [멘티 튜토리얼](https://github.com/typescript-study/docuement-wiki/wiki/mentee)
 
 ---
 
