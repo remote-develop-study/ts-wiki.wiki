@@ -49,3 +49,9 @@
 - Arguments => 인수 || 인자
 - Section => 장
 - return => 반환
+
+Mode           | Input     | Output                       | Output File Extension
+---------------|-----------|------------------------------|----------------------
+`preserve`     | `<div />` | `<div />`                    | `.jsx`
+`react`        | `<div />` | `React.createElement("div")` | `.js`
+`react-native` | `<div />` | `<div />`                    | `.js`
