@@ -35,23 +35,17 @@
 본문 제목 : 타입스크립트인 이유 (Why TypeScript)  
 
 ## 단어 Alias
-- JavaScript => JavaScript 그대로 표기
-- => 참조
-- Arrow Functions => 화살표 함수
-- Types => 타입
-- Specifically => 구체적으로
-- For example => 예를 들어
-- emit => 생성
-- error => 오류
-- 유형 => 타입
-- Parameter => 매개 변수
-- Arguments => 인수 || 인자
-- Section => 장
-- return => 반환
-
- 대상        |  변경된 내용  |  기타 설명            
--------------|--------------|--------------
-TypeScript | TypeScript | 그대로 표기
-JavaScript | JavaScript | 그대로 표기
-References | 참조 |
-References | 참조 |
+ 대상       |  번역 반영  |  기타 설명            
+------------|------------|--------------
+ TypeScript | TypeScript | 그대로 표기
+ JavaScript | JavaScript | 그대로 표기
+ Arrow Functions | 화살표 함수 |
+ Types | 타입 | 유형이 아닌 타입으로 통일
+ Specifically | 구체적으로 |
+ For example | 예를 들어 |
+ emit | 생성 또는 발생 | 상황에 맞게 번역
+ error | 오류 |
+ Parameter | 매개 변수 |
+ Arguments | 인수 또는 인자 |
+ Section | 장 또는 섹션 | 잘 읽히는 방향으로 번역
+ return | 반환 |
