@@ -35,9 +35,8 @@
 본문 제목 : 타입스크립트인 이유 (Why TypeScript)  
 
 ## 단어 Alias
-- TypeScript => TypeScript 그대로 표기
 - JavaScript => JavaScript 그대로 표기
-- References => 참조
+- => 참조
 - Arrow Functions => 화살표 함수
 - Types => 타입
 - Specifically => 구체적으로
@@ -50,8 +49,9 @@
 - Section => 장
 - return => 반환
 
-Mode           | Input     | Output                       | Output File Extension
----------------|-----------|------------------------------|----------------------
-`preserve`     | `<div />` | `<div />`                    | `.jsx`
-`react`        | `<div />` | `React.createElement("div")` | `.js`
-`react-native` | `<div />` | `<div />`                    | `.js`
+ 대상        |  변경된 내용  |  기타 설명            
+-------------|--------------|--------------
+TypeScript | TypeScript | 그대로 표기
+JavaScript | JavaScript | 그대로 표기
+References | 참조 |
+References | 참조 |
